@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dhiraj Jadhav — Data Science & ML Engineer portfolio. Python, machine learning, and end-to-end AI pipelines.">
+    <title>Dhiraj Jadhav | Data Science & ML Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="min-h-screen bg-[#050505] selection:bg-[#FF4500] selection:text-white">
+        <div class="noise-overlay"></div>
+
+        <!-- Navigation -->
+        <nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-8">
+            <div class="container mx-auto px-6 flex items-center justify-between">
+                <a href="#" id="nav-logo-link" class="text-2xl font-bold tracking-tighter font-serif">
+                    Dhiraj J.
+                </a>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#skills" id="nav-skills-link" class="text-sm text-gray-400 hover:text-white transition-colors duration-300">Skills</a>
+                    <a href="#projects" id="nav-projects-link" class="text-sm text-gray-400 hover:text-white transition-colors duration-300">Projects</a>
+                    <a href="#timeline" id="nav-timeline-link" class="text-sm text-gray-400 hover:text-white transition-colors duration-300">Hackathons</a>
+                </div>
+
+                <a href="mailto:jadhavdhiraj89004@gmail.com" id="nav-cta-link" class="inline-flex items-center justify-center px-6 py-3 rounded-full text-sm font-medium bg-white text-black hover:scale-105 hover:bg-gray-100 transition-all duration-300">
+                    Let's Connect
+                </a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-32 pb-20 bg-[#050505]">
+            <div class="absolute inset-0 z-0 pointer-events-none select-none">
+                <div class="absolute top-0 left-0 w-full h-full opacity-40 mix-blend-screen">
+                    <img src="https://framerusercontent.com/images/9zvwRJAavKKacVyhFCwHyXW1U.png?width=1536&height=1024" alt="" class="w-full h-full object-cover object-center" loading="eager">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#050505]/50 to-[#050505] z-10"></div>
+            </div>
+
+            <div class="absolute -left-[5%] top-[-10%] w-[40vw] max-w-[600px] z-10 pointer-events-none opacity-40 animate-float-left">
+                <img src="https://framerusercontent.com/images/KNhiA5A2ykNYqNkj04Hk6BVg5A.png?width=1540&height=1320" alt="" class="w-full h-auto object-contain" loading="lazy">
+            </div>
+
+            <div class="absolute -right-[5%] bottom-[0%] w-[35vw] max-w-[500px] z-10 pointer-events-none opacity-30 animate-float-right">
+                <img src="https://framerusercontent.com/images/X89VFCABCEjjZ4oLGa3PjbOmsA.png?width=1542&height=1002" alt="" class="w-full h-auto object-contain" loading="lazy">
+            </div>
+
+            <div class="container mx-auto px-6 relative z-20 text-center">
+                <div id="hero-content-wrapper" class="max-w-4xl mx-auto">
+                    <div class="reveal">
+                        <p class="text-[#FF4500] font-mono tracking-[0.3em] uppercase text-xs mb-6">Data Science & ML Engineer</p>
+                        <h1 class="text-6xl md:text-8xl font-medium leading-[1] tracking-tight mb-8 text-white font-serif">
+                            Dhiraj Jadhav.
+                        </h1>
+                    </div>
+
+                    <div class="reveal" style="transition-delay: 200ms;">
+                        <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-12 font-light tracking-wide leading-relaxed">
+                            Turning complex data into intelligent predictions. Specialized in Python, Machine Learning, and end-to-end AI pipelines.
+                        </p>
+                    </div>
+
+                    <div class="reveal flex flex-col items-center gap-6" style="transition-delay: 400ms;">
+                        <div class="flex items-center gap-6">
+                            <a href="https://github.com/dhiraj089" id="hero-github-link" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300" aria-label="GitHub">
+                                <iconify-icon icon="lucide:github" class="text-xl"></iconify-icon>
+                            </a>
+                            <a href="https://linkedin.com/in/dhiraj-jadhav-134111371" id="hero-linkedin-link" class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300" aria-label="LinkedIn">
+                                <iconify-icon icon="lucide:linkedin" class="text-xl"></iconify-icon>
+                            </a>
+                        </div>
+
+                        <div class="flex items-center gap-4 text-[10px] uppercase tracking-widest mt-12 font-mono text-gray-500">
+                            <span id="current-time">--:--</span>
+                            <span class="w-px h-3 bg-white/20"></span>
+                            <span>Mumbai, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-32 relative">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mb-24">
+                    <h2 class="text-4xl md:text-6xl text-white mb-8 font-serif reveal">The Toolkit.</h2>
+                    <p class="text-xl text-gray-500 font-light reveal" style="transition-delay: 100ms;">A diverse set of technologies focused on statistical analysis, machine learning modeling, and scalable cloud infrastructure.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                    <div class="reveal flex flex-col gap-6">
+                        <div class="flex items-center gap-3 text-[#FF4500]">
+                            <iconify-icon icon="lucide:code-2" class="text-2xl"></iconify-icon>
+                            <h3 class="text-lg font-medium tracking-tight">Languages</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Python</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">JavaScript</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">SQL</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">HTML/CSS</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">NumPy</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Pandas</span>
+                        </div>
+                    </div>
+
+                    <div class="reveal flex flex-col gap-6" style="transition-delay: 100ms;">
+                        <div class="flex items-center gap-3 text-[#FF4500]">
+                            <iconify-icon icon="lucide:brain-circuit" class="text-2xl"></iconify-icon>
+                            <h3 class="text-lg font-medium tracking-tight">ML & AI</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Scikit-learn</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Random Forest</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Decision Tree</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Anomaly Detection</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Generative AI</span>
+                        </div>
+                    </div>
+
+                    <div class="reveal flex flex-col gap-6" style="transition-delay: 200ms;">
+                        <div class="flex items-center gap-3 text-[#FF4500]">
+                            <iconify-icon icon="lucide:database" class="text-2xl"></iconify-icon>
+                            <h3 class="text-lg font-medium tracking-tight">Data Engineering</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">MySQL</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Power BI</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Excel</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Data Visualization</span>
+                        </div>
+                    </div>
+
+                    <div class="reveal flex flex-col gap-6" style="transition-delay: 300ms;">
+                        <div class="flex items-center gap-3 text-[#FF4500]">
+                            <iconify-icon icon="lucide:cloud" class="text-2xl"></iconify-icon>
+                            <h3 class="text-lg font-medium tracking-tight">Platforms</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Oracle Cloud</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Google Cloud</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Vercel</span>
+                            <span class="skill-chip px-3 py-1.5 rounded-lg text-xs">Git/GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-40 relative bg-[#0a0a0a]">
+            <div class="container mx-auto px-6">
+                <div class="reveal mb-32 text-center">
+                    <h2 class="text-5xl md:text-7xl font-serif mb-6">Selected Works</h2>
+                    <p class="text-gray-500">Solving real-world problems with data-driven intelligence.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                    <div class="parallax-card-down">
+                        <div class="reveal bg-[#FF4500] rounded-[2rem] p-10 md:p-14 min-h-[500px] flex flex-col justify-between shadow-2xl group cursor-pointer">
+                            <div class="flex justify-between items-start">
+                                <div class="w-14 h-14 rounded-2xl bg-black/10 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <iconify-icon icon="lucide:activity" class="text-black text-3xl"></iconify-icon>
+                                </div>
+                                <span class="text-black font-mono text-sm opacity-60 uppercase tracking-widest">ML Health Analysis</span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-4xl md:text-5xl text-black font-serif leading-none mb-6">Prevento.</h3>
+                                <p class="text-black/80 text-lg mb-8 leading-relaxed">
+                                    An AI-powered system that predicts potential diseases using classification algorithms like Random Forest and Decision Trees. Built with an intuitive UI for risk assessment.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-black/10 rounded-full text-xs font-medium text-black/70">Scikit-learn</span>
+                                    <span class="px-3 py-1 bg-black/10 rounded-full text-xs font-medium text-black/70">Pandas</span>
+                                    <span class="px-3 py-1 bg-black/10 rounded-full text-xs font-medium text-black/70">Classification</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="parallax-card-up lg:mt-32">
+                        <div class="reveal bg-[#111] border border-white/5 rounded-[2rem] p-10 md:p-14 min-h-[500px] flex flex-col justify-between shadow-2xl group cursor-pointer hover:border-[#FF4500]/30 transition-all duration-500">
+                            <div class="flex justify-between items-start">
+                                <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center group-hover:rotate-12 transition-transform">
+                                    <iconify-icon icon="lucide:shield-check" class="text-white text-3xl"></iconify-icon>
+                                </div>
+                                <span class="text-white/40 font-mono text-sm uppercase tracking-widest">Anomaly Detection</span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-4xl md:text-5xl text-white font-serif leading-none mb-6">ClearTrace.</h3>
+                                <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                                    Fraud detection system identifying suspicious financial transactions through anomaly detection and pattern analysis. Includes dynamic visualization dashboards for real-time monitoring.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-white/5 rounded-full text-xs font-medium text-white/40">Python</span>
+                                    <span class="px-3 py-1 bg-white/5 rounded-full text-xs font-medium text-white/40">Power BI</span>
+                                    <span class="px-3 py-1 bg-white/5 rounded-full text-xs font-medium text-white/40">Financial AI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline / Achievements -->
+        <section id="timeline" class="py-32">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <h2 class="text-4xl font-serif mb-16 reveal">Hackathons & Impact.</h2>
+
+                <div class="space-y-12">
+                    <div class="reveal flex gap-8 md:gap-16 border-l border-white/10 pl-8 relative">
+                        <div class="absolute w-3 h-3 bg-[#FF4500] rounded-full -left-[6px] top-2 shadow-[0_0_15px_#FF4500]"></div>
+                        <div class="flex-1">
+                            <span class="text-[#FF4500] font-mono text-xs uppercase tracking-widest mb-2 block">Runner-Up | Mar 2026</span>
+                            <h3 class="text-2xl font-medium mb-2">HackNova - AI/ML Track</h3>
+                            <p class="text-gray-500">National level 12-hour hackathon. Secured runner-up position with Team Nexus for innovative ML solution.</p>
+                        </div>
+                    </div>
+
+                    <div class="reveal flex gap-8 md:gap-16 border-l border-white/10 pl-8 relative" style="transition-delay: 100ms;">
+                        <div class="absolute w-3 h-3 bg-white/20 rounded-full -left-[6px] top-2"></div>
+                        <div class="flex-1">
+                            <span class="text-gray-500 font-mono text-xs uppercase tracking-widest mb-2 block">Achievement | 2025</span>
+                            <h3 class="text-2xl font-medium mb-2">HackStomp 2025</h3>
+                            <p class="text-gray-500">Received Certificate of Appreciation for innovation-driven development at Universal SkillTech University.</p>
+                        </div>
+                    </div>
+
+                    <div class="reveal flex gap-8 md:gap-16 border-l border-white/10 pl-8 relative" style="transition-delay: 200ms;">
+                        <div class="absolute w-3 h-3 bg-white/20 rounded-full -left-[6px] top-2"></div>
+                        <div class="flex-1">
+                            <span class="text-gray-500 font-mono text-xs uppercase tracking-widest mb-2 block">Participation | 2025</span>
+                            <h3 class="text-2xl font-medium mb-2">DataWeb Hackathon</h3>
+                            <p class="text-gray-500">Immersive project-based hackathon focused on data-centric web applications sponsored by IEEE.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="py-32 bg-[#080808]">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-serif mb-16 text-center reveal">Credentials.</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                    <div class="reveal p-6 rounded-2xl bg-[#111] border border-white/5 hover:border-[#FF4500]/20 transition-all">
+                        <iconify-icon icon="logos:oracle" class="text-2xl mb-4"></iconify-icon>
+                        <h4 class="text-sm font-medium mb-1">AI Foundations Associate</h4>
+                        <p class="text-xs text-gray-500">Oracle Cloud Infrastructure 2025</p>
+                    </div>
+                    <div class="reveal p-6 rounded-2xl bg-[#111] border border-white/5 hover:border-[#FF4500]/20 transition-all" style="transition-delay: 100ms;">
+                        <iconify-icon icon="logos:google-cloud" class="text-2xl mb-4"></iconify-icon>
+                        <h4 class="text-sm font-medium mb-1">Generative AI Studio</h4>
+                        <p class="text-xs text-gray-500">Google Cloud / Simplilearn</p>
+                    </div>
+                    <div class="reveal p-6 rounded-2xl bg-[#111] border border-white/5 hover:border-[#FF4500]/20 transition-all" style="transition-delay: 200ms;">
+                        <iconify-icon icon="mdi:language-python" class="text-2xl mb-4 text-[#FF4500]"></iconify-icon>
+                        <h4 class="text-sm font-medium mb-1">Python for Data Science</h4>
+                        <p class="text-xs text-gray-500">IBM / Cognitive Class</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Footer -->
+        <footer id="contact" class="py-24 border-t border-white/5 relative overflow-hidden">
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-12 text-center md:text-left">
+                    <div>
+                        <h2 class="text-5xl font-serif mb-4">Ready to innovate?</h2>
+                        <p class="text-gray-500">Open to internships and collaboration in Data Science.</p>
+                    </div>
+                    <div class="flex flex-col gap-6 items-center md:items-end">
+                        <a href="mailto:jadhavdhiraj89004@gmail.com" class="text-2xl font-serif text-[#FF4500] hover:scale-105 transition-transform">jadhavdhiraj89004@gmail.com</a>
+                        <div class="flex gap-8 text-gray-400">
+                            <a href="https://github.com/dhiraj089" id="footer-gh" class="hover:text-white">GitHub</a>
+                            <a href="https://linkedin.com/in/dhiraj-jadhav-134111371" id="footer-li" class="hover:text-white">LinkedIn</a>
+                            <a href="assets/resume.pdf" id="footer-resume" class="hover:text-white" download>Download Resume</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between text-xs text-gray-600">
+                    <p>© 2026 Dhiraj Jadhav. All rights reserved.</p>
+                    <p>Designed with intentionality.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
